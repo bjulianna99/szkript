@@ -17,9 +17,9 @@ random
 - random()
 
 colorsys
--rgb_to_hsv()
-hls_to_rgb()
-hsv_to_rgb()
+- rgb_to_hsv()
+- hls_to_rgb()
+- hsv_to_rgb()
 
 bj_szinek
 - bj_szinkod()
