@@ -5,6 +5,7 @@ Bálint Julianna
 A program öt véletlenszerű színt generál. A felhasználó vélaszthat világos és sötét színpaletta között. A program megjeleníti a színeket és a hozzájuk tartozó HEX-kódokat, amelyeket kattintással a vágólapra lehet másolni.
 
 A modulok és a használt függvények:
+
 tkinter
 - Tk()
 - Label()
