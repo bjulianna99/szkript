@@ -29,4 +29,4 @@ main.py
 - uj_szinek()
 
 Osztályok
-BJPaletta
+- BJPaletta
